@@ -1,0 +1,8 @@
+HERENCIA Y POLIMORFISMO
+1. Para la implementación de la herencia cree una superclase (Persona)
+que contenía atributos básicos de una persona para que despues sean heredados por subclases
+como Estudiante, Personal y Profesor usando extends. En las clases hijas mencionadas antes, agregue los
+atributos de Persona al constructor de cada clase y dentro del mismo use super() para inicializarlos.
+2. Para la implementación del polimorfismo cree una interface (contrato) que tuviera dos metodos claves 
+(obtenerRol() y obtenerInformacionCompleta()) que luego se implementarian en cada clase definiendo la acción
+que tomaría en cada una de ellas. Cada clase devolvió un String diferente.
